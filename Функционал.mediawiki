@@ -1,0 +1,16 @@
+Добро пожаловать в описание функционала.
+Welcome to description of the utility.
+
+Данная утилита позволяет сократить имена файлов до указанного размера в байтах.
+Скрипт запрашивает путь к директории и максимальный допустимый для имени файла вес.
+Затем, скрипт сканирует указанную директорию, выявляя имена файлов, превышающие максимально допустимое значение. Анализ производится в кодировке utf-8, латинские буквы и спецсимволы занимают по 1B, кириллические буквы - 2B.
+После вывода списка файлов, которые необходимо переименовать, утилита запрашивает подтверждение у пользователя.
+В случае согласия, программа формирует массив старых имен файлов и, обращаясь к ним по очереди, удаляет по одному символу с конца, в каждой итерации проверяя, стала ли длина имени соответствующей требованиям пользователя.
+После переименования всех файлов, утилита запрашивает - необходимо ли сканирование в иной директории.
+
+This utility allows you to shorten file names to the specified size in bytes.
+The script requests the path to the directory and the maximum weight allowed for the file name.
+After, the script scans the specified directory, revealing file names exceeding the maximum allowed value. The analysis is performed in utf-8 encoding, Latin letters and special characters occupy 1B each, Cyrillic letters - 2B.
+After displaying a list of files that need to be renamed, the utility asks the users confirmation.
+If user has confirmed, the program generates an array of old file names and, referring to them in turn, deletes one character from the end, checking in each iteration whether the length of the name has become appropriate to the user's requirements.
+After renaming all the files, the utility asks to scan in a different directory.
